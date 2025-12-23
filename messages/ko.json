@@ -1,0 +1,10 @@
+{
+  "HomePage": {
+    "title": "K-짜장맵",
+    "description": "한국인에게는 실패 없는 맛집 지도, 외국인에게는 K-푸드 입문 가이드"
+  },
+  "Common": {
+    "loading": "로딩중...",
+    "search": "검색"
+  }
+}
